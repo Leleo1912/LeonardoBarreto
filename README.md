@@ -13,7 +13,7 @@
 <p>📫 How to reach me: <strong>leobarretosan@gmail.com</a></strong></p>
 </li>
 <li>
-<p>⚡ What I like to do: <strong>I like to play football, videogames and watch videos… and study of course</strong></p>
+<p>⚡ What I like to do: <strong>I like to play football, videogames and go to the gym</strong></p>
 </li>
 <h3 align="center">Connect with me:</h3>
 <div align="center">
