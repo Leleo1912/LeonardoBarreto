@@ -4,10 +4,10 @@
 <li>
 <p>🔭 I’m currently working in <strong>Technical Support and Technical Approval</strong></p>
 <li>
-<p>🌱 I’m currently learning <strong>Python, SQL, Power BI, SAP and JavaScript</strong></p>
+<p>🌱 I’m currently learning <strong>Python, SQL, Docker, Cloud</strong></p>
 </li>
 <li>
-<p>👯 I’m looking to collaborate on <strong>Data Analisys projects</strong></p>
+<p>👯 I’m looking to collaborate on <strong>Data Analisys or Data Engineering</strong></p>
 </li>
 <li>
 <p>📫 How to reach me: <strong>leobarretosan@gmail.com</a></strong></p>
